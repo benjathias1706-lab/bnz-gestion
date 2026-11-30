@@ -1,0 +1,27 @@
+{
+  "name": "Design | BNZ Gestión",
+  "short_name": "Design BNZ",
+  "description": "Tareas, agenda, economía y presupuestos de Design | BNZ.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#262626",
+  "theme_color": "#262626",
+  "icons": [
+    {"src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icono-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Asistente", "short_name": "Asistente", "url": "./#ia", "icons": [{"src": "icono-192.png", "sizes": "192x192"}]},
+    {"name": "Tareas", "url": "./#tareas", "icons": [{"src": "icono-192.png", "sizes": "192x192"}]},
+    {"name": "Nuevo presupuesto", "short_name": "Presupuesto", "url": "./#presupuestos", "icons": [{"src": "icono-192.png", "sizes": "192x192"}]}
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {"title": "title", "text": "text", "url": "url"}
+  }
+}
