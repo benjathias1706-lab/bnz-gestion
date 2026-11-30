@@ -1,6 +1,6 @@
 /* Design | BNZ Gestión: guarda la app para que abra rápido y sin señal.
    Siempre intenta traer la versión nueva primero; si no hay internet, usa la guardada. */
-const CACHE = 'bnz-v3';
+const CACHE = 'bnz-v3b';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icono-192.png', './icono-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).catch(() => {}));
